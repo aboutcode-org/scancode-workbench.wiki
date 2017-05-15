@@ -2,7 +2,7 @@
 
 The AboutCode Manager allows you take the scan results from the ScanCode Toolkit and create a component-level software inventory. The conclusions (Concluded License, Concluded Owner, etc.) you make when creating your component can then be exported to a JSON file.
 
-##Views
+## Views
 ### Directory Tree
 
 An interactive directory tree is always present on the left side of the application. The tree is expandable and collapsible. This allows the user to navigate the codebase structure. If a directory is selected, only that directory and its sub-files and folders will be shown in the view. Similarly, if a single file is selected, only information for that selected file will be shown.
