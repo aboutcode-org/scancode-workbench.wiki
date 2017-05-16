@@ -1,6 +1,6 @@
 ![aboutcode-logo](https://github.com/nexB/aboutcode-manager/raw/master/assets/images/aboutcode-logo.png)
 
-The AboutCode Manager allows you take the scan results from the ScanCode Toolkit and create a component-level software inventory. The conclusions (Concluded License, Concluded Owner, etc.) you make when creating your component can then be exported to a JSON file.
+AboutCode Manager allows you take the scan results from the ScanCode Toolkit and create a component-level software inventory. The conclusions (Concluded License, Concluded Owner, etc.) you make when creating your component can then be exported to a JSON or SQLite file. In addition, Components created in AboutCode Manager can be exported to [DejaCode](https://www.nexb.com/products.html)
 
 ## Views
 ### Directory Tree
