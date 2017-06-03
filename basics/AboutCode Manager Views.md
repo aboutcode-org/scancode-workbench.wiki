@@ -1,0 +1,36 @@
+# AboutCode Manager Views
+## Directory Tree
+ 
+An interactive directory tree is always present on the left side of the 
+application. The tree is expandable and collapsible. This allows the user to 
+navigate the codebase structure. If a directory is selected, only that directory 
+and its sub-files and folders will be shown in the view. Similarly, if a single 
+file is selected, only information for that selected file will be shown.
+ 
+![aboutcode-manager-codebase-view](https://github.com/nexB/aboutcode-manager/wiki/codebase-tree.gif)
+ 
+## Table View
+ 
+In the table view, the available clues detected by ScanCode Toolkit are shown 
+in a tabular format. A user can see provenance clues such as license and 
+copyright information detected by ScanCode Toolkit. A user can also see the 
+file information (such as file type, file size, sha1, etc) and package 
+information (package type, primary language of package) that was detected. The 
+columns can be sorted as well as shown or hidden based on what the user’s 
+preferences. Searching for specific clues (license names, copyrights, etc.) is 
+also available in this view.
+ 
+![aboutcode-manager-table-view](https://github.com/nexB/aboutcode-manager/wiki/table-view.gif)
+ 
+## Node View
+ 
+The node view is where a user can create components from packages or files in 
+their codebase. Selecting the nodes of the tree will expand or collapse the 
+code structure. The numbers next to the file name are intended to help the user 
+navigate to directories with the most clues. The first number is the number of 
+files contained in that directory. The second number is the number of detected 
+clues from ScanCode Toolkit (for example, detected license and detected 
+copyright). These numbers can help a user navigate to directories that have a 
+large amount of scancode clues that were detected in proportion to files.
+ 
+![aboutcode-manager-node-view](https://github.com/nexB/aboutcode-manager/wiki/node-view.gif)
