@@ -1,8 +1,8 @@
 # Building
  
-* [Linux](https://github.com/nexB/aboutcode-manager/wiki/basics/Building#linux)
-* [macOS](https://github.com/nexB/aboutcode-manager/wiki/basics/Building#macos)
-* [Windows](https://github.com/nexB/aboutcode-manager/wiki/basics/Building#windows)
+* [Linux](https://github.com/nexB/aboutcode-manager/wiki/Building#linux)
+* [macOS](https://github.com/nexB/aboutcode-manager/wiki/Building#macos)
+* [Windows](https://github.com/nexB/aboutcode-manager/wiki/Building#windows)
  
 ## Requirements
  
