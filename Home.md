@@ -9,7 +9,9 @@ Manager can be exported to [DejaCode](https://www.nexb.com/products.html)
 **Basics**
 * [[Building]]
 * [[AboutCode Manager Views]]
+* [[Platform Support]]
  
 **Tutorials**
 * [[Creating Components]]
 * [[Navigating the Node View]]
+* [[Import/Export JSON File]]
