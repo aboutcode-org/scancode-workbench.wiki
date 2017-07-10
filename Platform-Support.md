@@ -19,12 +19,17 @@ The Priority definitions are:
 | MacOS  | 10.11 El Capitan  | x64  | 2  |   |
 | MacOS  | 10.12 Sierra  | x64  | 2  |   |
 | Linux Deb  | Ubuntu 12.04  | x64  | 1  | From Electron Docs: Whether the prebuilt binary can run on a distribution depends on whether the distribution includes the libraries that Electron is linked to on the building platform, so only Ubuntu 12.04 is guaranteed to work.  |
-| x  | x  | x  | x  | x  |
-| x  | x  | x  | x  | x  |
-| x  | x  | x  | x  | x  |
-| x  | x  | x  | x  | x  |
+| Linux Deb  | Ubuntu 14.xx  | x64  | 2  | Verified to be able to run the prebuilt binaries of Electron  |
+| Linux Deb  | Ubuntu 16.xx  | x64  | 2  | Verified to be able to run the prebuilt binaries of Electron  |
+| Linux  | Fedora 21  | x64  | 2  | Verified to be able to run the prebuilt binaries of Electron  |
+| Linux  | Debian 8  | x64  | 2  | Verified to be able to run the prebuilt binaries of Electron  |
+| Linux RH  | CentOS 7.xx  | x64  | ?  | x  |
+| Linux RH  | RHEL 7.xx  | x64  | ?  | x  |
 
+## Electron Supported Platforms
+https://electron.atom.io/docs/tutorial/supported-platforms/
 
+The following platforms are supported by Electron:
 
 
 
