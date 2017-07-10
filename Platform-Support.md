@@ -9,7 +9,20 @@ The Priority definitions are:
 
 | OS Group  | Desktop OS  Version | Arch | Priority | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Windows  | Windows 7 SP1  | x64  | 1  |   |
+| Windows  | Windows 10 SP?  | x64  | 2  | Current primary Windows platform?  |
+| Windows  | Windows XP  | na  | Not supported  |   |
+| Windows  | Windows Vista  | na  | Not supported  |   |
+| Windows  | Windows 8.x  | na  | Not supported  |   |
+| MacOS  | 10.9 Mavericks  | x64  | 1  |   |
+| MacOS  | 10.10 Yosemite  | x64  | 2  |   |
+| MacOS  | 10.11 El Capitan  | x64  | 2  |   |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+
+
+
 
 [More to come . . . .]
