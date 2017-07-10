@@ -17,9 +17,13 @@ The Priority definitions are:
 | MacOS  | 10.9 Mavericks  | x64  | 1  |   |
 | MacOS  | 10.10 Yosemite  | x64  | 2  |   |
 | MacOS  | 10.11 El Capitan  | x64  | 2  |   |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| MacOS  | 10.12 Sierra  | x64  | 2  |   |
+| Linux Deb  | Ubuntu 12.04  | x64  | 1  | From Electron Docs:
+Whether the prebuilt binary can run on a distribution depends on whether the distribution includes the libraries that Electron is linked to on the building platform, so only Ubuntu 12.04 is guaranteed to work.  |
+| x  | x  | x  | x  | x  |
+| x  | x  | x  | x  | x  |
+| x  | x  | x  | x  | x  |
+| x  | x  | x  | x  | x  |
 
 
 
