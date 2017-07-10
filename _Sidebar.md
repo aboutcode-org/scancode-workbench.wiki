@@ -1,6 +1,7 @@
 **Basics**
 * [[Building]]
 * [[AboutCode Manager Views]]
+* [[Platform Support]]
  
 **Tutorials**
 * [[Creating Components]]
