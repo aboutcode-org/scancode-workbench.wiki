@@ -10,7 +10,7 @@ The Priority definitions are:
 | OS Group  | Desktop OS  Version | Arch | Priority | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Windows  | Windows 7 SP1  | x64  | 1  |   |
-| Windows  | Windows 10 SP?  | x64  | 2  | Current primary Windows platform?  |
+| Windows  | Windows 10 SP?  | x64  | 2  | Current primary Windows platform  |
 | Windows  | Windows XP  | na  | Not supported  |   |
 | Windows  | Windows Vista  | na  | Not supported  |   |
 | Windows  | Windows 8.x  | na  | Not supported  |   |
@@ -23,8 +23,8 @@ The Priority definitions are:
 | Linux Deb  | Ubuntu 16.xx  | x64  | 2  | Verified to be able to run the prebuilt binaries of Electron  |
 | Linux  | Fedora 21  | x64  | 2  | Verified to be able to run the prebuilt binaries of Electron  |
 | Linux  | Debian 8  | x64  | 2  | Verified to be able to run the prebuilt binaries of Electron  |
-| Linux RH  | CentOS 7.xx  | x64  | ?  | x  |
-| Linux RH  | RHEL 7.xx  | x64  | ?  | x  |
+| Linux RH  | CentOS 7.xx  | x64  | ?  |   |
+| Linux RH  | RHEL 7.xx  | x64  | ?  |   |
 
 ## Electron Supported Platforms
 https://electron.atom.io/docs/tutorial/supported-platforms/
