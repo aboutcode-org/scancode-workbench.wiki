@@ -14,4 +14,4 @@ Manager can be exported to [DejaCode](https://www.nexb.com/products.html)
 **Tutorials**
 * [[Creating Components]]
 * [[Navigating the Node View]]
-* [[Import JSON/Export SQLite to JSON]]
+* [[Import JSON & Export SQLite to JSON]]
