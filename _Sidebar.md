@@ -6,4 +6,4 @@
 **Tutorials**
 * [[Creating Components]]
 * [[Navigating the Node View]]
-* [[Import/Export]]
+* [[Import/Export JSON File]]
