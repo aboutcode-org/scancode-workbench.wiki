@@ -6,7 +6,7 @@ Concluded Owner, etc.) you make when creating your component can then be
 exported to a JSON or SQLite file. In addition, Components created in AboutCode 
 Manager can be exported to [DejaCode](https://www.nexb.com/products.html)
 
-**Basics**
+### Basics
 * [[Building]]
 * [[AboutCode Manager Views]]
 * [[Platform Support]]
