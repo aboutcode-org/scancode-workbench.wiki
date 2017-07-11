@@ -11,7 +11,7 @@ Manager can be exported to [DejaCode](https://www.nexb.com/products.html)
 * [[AboutCode Manager Views]]
 * [[Platform Support]]
  
-**Tutorials**
+### Tutorials
 * [[Creating Components]]
 * [[Navigating the Node View]]
 * [[Import JSON & Export SQLite to JSON]]
