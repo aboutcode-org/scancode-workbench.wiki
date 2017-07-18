@@ -6,5 +6,5 @@
 **Tutorials**
 * [[Creating Components]]
 * [[Navigating the Node View]]
-* [[Import JSON & Export SQLite to JSON]]
+* [[Import JSON & Export JSON]]
 * [[Open & Save a SQLite File]]
