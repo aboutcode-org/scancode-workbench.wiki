@@ -12,4 +12,4 @@ Use the dropdown at the top of the view to select the attribute you want to exam
 
 When you select an attribute, the Chart Summary View will automatically refresh to display a horizontal bar chart showing -- in descending order of frequency -- each value identified in the scanned codebase for the selected attribute and the number of times it occurs in the codebase.  You can also see the value for a particular entry in the bar chart in a tooltip that appears when you move your cursor over the text on the left or the bar on the right.
 
-
+![aboutcode-manager-bar-chart-tooltip](https://github.com/nexB/aboutcode-manager/wiki/bar-chart-tooltip.png)
