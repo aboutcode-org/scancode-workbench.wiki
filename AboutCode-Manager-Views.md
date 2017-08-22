@@ -1,4 +1,3 @@
-# AboutCode Manager Views
 ## Directory Tree
  
 An interactive directory tree is always present on the left side of the 
