@@ -1,6 +1,6 @@
 ## Display the view
 
-![aboutcode-manager-bar-chart-tooltip](https://github.com/nexB/aboutcode-manager/wiki/aboutcode-mananger-chart-summary.gif)
+![aboutcode-manager-chart-summary](https://github.com/nexB/aboutcode-manager/wiki/aboutcode-manager-chart-summary.gif)
 
 Once you have a SQLite file loaded into AboutCode Manager, displaying the Chart 
 Summary View is easy:
@@ -24,6 +24,9 @@ particular entry in the bar chart in a tooltip that appears when you move your
 cursor over the text on the left or the bar on the right. 
 
 ## Filter Chart Summary
+
+![aboutcode-manager-chart-summary-filtering](https://github.com/nexB/aboutcode-manager/wiki/aboutcode-manager-chart-summary-filter.gif)
+
 You can further filter the summary results by choosing a specific directory or 
 file in the Tree View. The chart will then only show results for that selected 
 directory or file.
