@@ -6,7 +6,7 @@ navigate the codebase structure. If a directory is selected, only that directory
 and its sub-files and folders will be shown in the view. Similarly, if a single 
 file is selected, only information for that selected file will be shown.
  
-![aboutcode-manager-codebase-view](https://github.com/nexB/aboutcode-manager/wiki/codebase-tree.gif)
+![aboutcode-manager-codebase-view](https://github.com/nexB/aboutcode-manager/wiki/navigate-code-tree.gif)
  
 ## Table View
  
