@@ -2,6 +2,8 @@
 
 * We have provided a set of sample scans that you can quickly review in AboutCode Manager in order to get a sense of its functionality and the types of information captured by a scan.  The samples are located at [https://github.com/nexB/aboutcode-manager/tree/develop/samples](https://github.com/nexB/aboutcode-manager/tree/develop/samples).
 
+![Import a JSON file](https://github.com/nexB/aboutcode-manager/wiki/import-json-file.gif)
+
 * To import a ScanCode JSON file:
   * Open the `File` menu and select `Import JSON File` (keyboard shortcut: <kbd>Ctrl+I</kbd> or <kbd>&#8984;+I</kbd>).
   * In the dialog window that opens, navigate to the JSON file you want to import, select the file and click `Open`.
