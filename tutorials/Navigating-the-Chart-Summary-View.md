@@ -1,7 +1,5 @@
 ## Display the view
 
-![aboutcode-manager-chart-summary](https://github.com/nexB/aboutcode-manager/wiki/aboutcode-manager-chart-summary.gif)
-
 Once you have a SQLite file loaded into AboutCode Manager, displaying the Chart 
 Summary View is easy:
 
@@ -11,6 +9,8 @@ Summary View is easy:
 <kbd>&#8984;+Shift+D</kbd>).
 
 ## Select an attribute
+
+![aboutcode-manager-chart-summary](https://github.com/nexB/aboutcode-manager/wiki/aboutcode-manager-chart-summary.gif)
 
 Use the dropdown at the top of the view to select the attribute you want to 
 examine (e.g., `Copyright Statements`, `License Key`).  These attribute values 
