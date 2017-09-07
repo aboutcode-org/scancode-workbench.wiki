@@ -9,17 +9,18 @@
 ### Linux
 * Python 2.7
 * [Node.js](https://nodejs.org/en/) 6.x or later
-* npm 3.10.x or later (run `npm install -g npm`)
+* npm 3.10.x or later but not more recent than 5.2.0 (run `npm install -g npm`)
  
 ### MacOS
 * Python 2.7
 * [Node.js](https://nodejs.org/en/) 6.x or later
-* npm 3.10.x or later (run `npm install -g npm`)
+* npm 3.10.x or later but not more recent than 5.2.0 (run `npm install -g npm`)
 * Command Line Tools for [Xcode](https://developer.apple.com/xcode/downloads/) 
 (run `xcode-select --install` to install)
  
 ### Windows
 * [Node.js](https://nodejs.org/en/) 6.x or later
+* npm 3.10.x or later but not more recent than 5.2.0
 * Python v2.7.x
   * Make sure your Python path is set. To verify, open a command prompt and 
   type `python`. Then, the version of python will be displayed.
