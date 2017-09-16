@@ -7,6 +7,8 @@ There are two ways to create a component:
 1. In the Node View, you can select the file name. A form will appear where you can fill in concluded information.
 2. In the directory tree on the left, right click on the file. Then, select `Edit Component`. The form will appear when you can fill in the concluded information.
 
+![aboutcode-manager-create-component-from-tree](https://github.com/nexB/aboutcode-manager/wiki/create-component3.gif)
+
 The following fields are available when creating a component:
  
 * Status - Used to document status of component creation (Analyzed - A component 
