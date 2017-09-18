@@ -7,8 +7,8 @@ exported to a JSON or SQLite file. In addition, Components created in AboutCode
 Manager can be exported to [DejaCode](https://www.nexb.com/products.html)
 
 ### Basics
-* [[Building]]
 * [[AboutCode Manager Views]]
+* [[Building]]
 * [[Platform Support]]
  
 ### Tutorials
