@@ -1,6 +1,6 @@
 **Basics**
-* [[Building]]
 * [[AboutCode Manager Views]]
+* [[Building]]
 * [[Platform Support]]
  
 **Tutorials**
