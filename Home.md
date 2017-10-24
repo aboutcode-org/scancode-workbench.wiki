@@ -12,8 +12,8 @@ Manager can be exported to [DejaCode](https://www.nexb.com/products.html)
 * [[Platform Support]]
  
 ### Tutorials
-* [[Import JSON & Export JSON]]
-* [[Open & Save a SQLite File]]
+* [[Import JSON and Export JSON]]
+* [[Open and Save a SQLite File]]
 * [[Creating Components]]
 * [[Navigating the Chart Summary View]]
 * [[Navigating the Node View]]
