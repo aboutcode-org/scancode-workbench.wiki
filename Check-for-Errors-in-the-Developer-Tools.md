@@ -4,4 +4,5 @@ When an unexpected error occurs in AboutCode Manager, you will normally see a di
 
 <img src="https://github.com/nexB/aboutcode-manager/wiki/dialog-error.png" width="75%" height="75%">
 
-If you can reproduce the error, use this approach to get the full stack trace and report the issue.
+
+If you can reproduce the error, use this approach to get the stack trace and report the issue. Open the Developer Tools with <kbd>Ctrl+Shift+I</kbd> or <kbd>Alt+Cmd+I</kbd>. From there, click the Console tab. Include the error that is logged in the issue in a code block or a file attachment.
