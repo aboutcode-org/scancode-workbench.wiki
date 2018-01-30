@@ -13,7 +13,7 @@
  
 ### MacOS
 * Python 2.7
-* [Node.js](https://nodejs.org/en/) 6.x or later
+* [Node.js](https://nodejs.org/en/) >=6.x or later but <=8.9.4
 * npm 3.10.x or later but <= 5.2.0 (run `npm install npm@5.2.0 -g`)
 * Command Line Tools for [Xcode](https://developer.apple.com/xcode/downloads/) 
 (run `xcode-select --install` to install)
