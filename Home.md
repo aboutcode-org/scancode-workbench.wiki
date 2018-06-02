@@ -16,7 +16,6 @@ Manager can be exported to [DejaCode](https://www.nexb.com/products.html)
 * [[Open and Save a SQLite File]]
 * [[Creating Components]]
 * [[Navigating the Chart Summary View]]
-* [[Navigating the Node View]]
 
 ### Debugging
 * [[Check for Errors in the Developer Tools]]
