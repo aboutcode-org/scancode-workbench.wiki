@@ -1,7 +1,7 @@
 ![aboutcode-logo](https://github.com/nexB/aboutcode-manager/blob/develop/assets/app/images/aboutcode-logo.png)
 
 AboutCode Manager allows you take the scan results from the ScanCode Toolkit and 
-create a conclusion-level software inventory. The individual Conclusions (e.g., Name, Version, License Expression, Owner) you make when creating your Conclusions can then be 
+create a software inventory annotated with your summaries or conclusions (we call these Conclusions) at any levels of the codebase your choose. The attributes you add (e.g., Name, Version, Owner, License Expression, Copyright) to your Conclusion about a single package or file -- or a higher-level group of packages and/or files -- can then be 
 exported to a JSON or SQLite file. In addition, Conclusions created in AboutCode 
 Manager can be exported to [DejaCode](https://www.nexb.com/products.html).
 
