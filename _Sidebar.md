@@ -6,7 +6,7 @@
 **Tutorials**
 * [[Import JSON and Export JSON]]
 * [[Open and Save a SQLite File]]
-* [[Creating Components]]
+* [[Creating Conclusions]]
 * [[Navigating the Chart Summary View]]
 
 ### Debugging
