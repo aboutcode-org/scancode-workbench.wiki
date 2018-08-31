@@ -1,4 +1,8 @@
 ![aboutcode-logo](https://github.com/nexB/aboutcode-manager/raw/master/assets/images/aboutcode-logo.png)
+
+![aboutcode-logo](https://github.com/nexB/aboutcode-manager/tree/develop/assets/app/images/aboutcode-logo.png)
+
+https://github.com/nexB/aboutcode-manager/tree/develop/assets/app/images
  
 AboutCode Manager allows you take the scan results from the ScanCode Toolkit and 
 create a component-level software inventory. The conclusions (Concluded License, 
