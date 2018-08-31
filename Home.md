@@ -1,6 +1,6 @@
 ![aboutcode-logo](https://github.com/nexB/aboutcode-manager/raw/master/assets/images/aboutcode-logo.png)
 
-![aboutcode-logo](https://github.com/nexB/aboutcode-manager/tree/develop/assets/app/images/aboutcode-logo.png)
+![aboutcode-logo](https://github.com/nexB/aboutcode-manager/blob/develop/assets/app/images/aboutcode-logo.png)
 
 https://github.com/nexB/aboutcode-manager/tree/develop/assets/app/images
  
