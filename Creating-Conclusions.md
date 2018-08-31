@@ -1,8 +1,10 @@
 # Creating Conclusions
  
-A Conclusion in AboutCode Manager refers to documentation of your conclusion about the name, version, owner, copyright, license expression and other attributes for a single software package or file or -- if you conclude these attributes are shared by a group of packages and/or files -- for that group of packages/files.
+A Conclusion in AboutCode Manager refers to the documentation of your analysis and conclusions about the name, version, owner, copyright, license expression and other attributes for a single software package or file or -- if you conclude these attributes are shared by a group of packages and/or files -- for that group of packages/files.  
+
+You can record your Conclusions throughout the codebase you're analyzing, at any levels of the codebase (i.e., nodes in the directory tree representing the codebase) you think will best reflect the results of your analysis.
  
-To create a Conclusion, navigate to the Scan Data Table view.
+To create a Conclusion, begin by navigating to the `Scan Data Table` view.
 
 <insert image of Scan Data Table view>
 
