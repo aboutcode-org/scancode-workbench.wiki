@@ -1,6 +1,6 @@
-# Creating Components
+# Creating Conclusions (work-in-progress)
  
-A Component is a set of software packages or files that share a name, version, owner, license and copyright. A conclusion in AboutCode Manager refers to documentation of your conclusion about the owner, copyright, and license for some set of software files at a Component level. To create a component, 
+A Component is a set of software packages or files that share a name, version, owner, license and copyright. A Conclusion in AboutCode Manager refers to documentation of your conclusion about the owner, copyright, license expression and other attributes for a single package or file or, if you conclude these attributes are shared by a group of packages and/or files, for that group of packages/files. To create a Conclusion:
  
 ![aboutcode-manager-create-component](https://github.com/nexB/aboutcode-manager/wiki/create-component2.gif)
 There are two ways to create a component:
