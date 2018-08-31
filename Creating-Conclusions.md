@@ -1,16 +1,19 @@
-# Creating Conclusions (work-in-progress)
+# Creating Conclusions
  
-A Component is a set of software packages or files that share a name, version, owner, license and copyright. A Conclusion in AboutCode Manager refers to documentation of your conclusion about the owner, copyright, license expression and other attributes for a single package or file or, if you conclude these attributes are shared by a group of packages and/or files, for that group of packages/files. To create a Conclusion:
+A Conclusion in AboutCode Manager refers to documentation of your conclusion about the name, version, owner, copyright, license expression and other attributes for a single software package or file or, if you conclude these attributes are shared by a group of packages and/or files, for that group of packages/files.
  
-![aboutcode-manager-create-component](https://github.com/nexB/aboutcode-manager/wiki/create-component2.gif)
-There are two ways to create a component:
-1. In the Node View, you can select the file name. A form will appear where you can fill in concluded information.
-2. In the directory tree on the left, right click on the file. Then, select `Edit Component`. The form will appear when you can fill in the concluded information.
+To create a Conclusion, navigate to the Scan Data Table view.
 
-![aboutcode-manager-create-component-from-tree](https://github.com/nexB/aboutcode-manager/wiki/create-component3.gif)
+<insert image of Scan Data Table view>
 
-### Component Definitions
-The following fields are available when creating a component:
+In the directory tree on the left, choose the directory, package or file you want to annotate, right-click that node, and select `Edit Conclusion` in the menu that appears. This will display a form with the path to that node displayed at the top of the form, and a series of attribute names (e.g., `Status`, `Name`, `Version`, `License Expression`, `Owner`, `Copyright`) and associated textboxes, dropdowns or radio buttons to record your input.
+
+<insert image of Conclusion form>
+
+### Conclusion Definitions
+The following fields are available when creating a Conclusion:
+
+(The following is currently being revised)
 
 Component Field|Description
 :---|:---
