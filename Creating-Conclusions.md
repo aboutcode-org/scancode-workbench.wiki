@@ -17,11 +17,11 @@ The following fields are available when creating a Conclusion:
 
 (The following is currently being revised)
 
-Component Field|Description
+Conclusion Field|Description
 :---|:---
-Status | Used to document status of component creation (**Analyzed** - A component has been created, **Needs Attention** - A component is flagged for further review, **Original Code** - A component is from your organization, **Not Reporting** - A component that will not be reported and can be ignored)
-Component | Primary component (usually a file, directory or library name). A Component is any software-related object. Any component can contain one or more subcomponents. Component Name + Component Version must be unique.
-Version | Component Version Number
+Status | Used to document status of Conclusion creation (**Analyzed** - A Conclusion has been created, **Needs Attention** - A Conclusion is flagged for further review, **Original Code** - A Conclusion is from your organization, **Not Reporting** - A Conclusion that will not be reported and can be ignored).
+Name | The primary name for your Conclusion (usually a file, directory or library name). A Conclusion can represent any software-related object. Any Conclusion can contain one or more sub-Conclusions. The combined Conclusion Name and Version must be unique.
+Version | The Conclusion version number.
 License | This is the License for the Component. A License includes both the facts of a license, primarily the text, as provided by its owner, as well as an organization's interpretation and policy regarding that license.
 Owner | An Owner identifies the original creator (copyright holder) of a component. If this component is in its original, unmodified state, the component owner is associated with the original author/publisher. If this component has been copied and modified, the component owner should be the owner that has copied and modified it.
 Copyright | The Copyright notice that applies to the Component under the License.
