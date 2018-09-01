@@ -15,8 +15,6 @@ In the directory tree on the left, choose the directory, package or file you wan
 ### Conclusion Definitions
 The following fields are available when creating a Conclusion:
 
-(The following is currently being revised)
-
 Conclusion Field|Description
 :---|:---
 Status | Used to document status of Conclusion creation.  The dropdown choices: **Analyzed** - A Conclusion has been created, **Needs Attention** - A Conclusion is flagged for further review, **Original Code** - A Conclusion is from your organization, **Not Reporting** - A Conclusion that will not be reported and can be ignored.
@@ -29,10 +27,10 @@ Modified | A Yes/No choice indicating whether the Conclusion code has been modif
 Deployed | A Yes/No choice indicating whether the Conclusion code has been deployed.
 Code Type | The default choices are **Source**, **Binary**, **Mixed** and **Document**.
 Notes | Any notes or comments the user wants to record.
-Feature | xxx
-Purpose | xxx
+Feature | The name of a product feature or codebase module that applies to the code covered by the Conclusion.
+Purpose | The type of code covered by the Conclusion, e.g., Core, Test, Build, Documentation.
 Programming Language | The primary language of the Conclusion code.
 Homepage URL | The homepage URL for the Conclusion code.
 Download URL | The download URL for the original Conclusion code.
 License URL | The URL for the primary license represented by the License Expression.
-Notice URL | xxx
+Notice URL | The URL for the license notice that applies to the code covered by the Conclusion.
