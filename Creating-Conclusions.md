@@ -33,6 +33,6 @@ Feature | xxx
 Purpose | xxx
 Programming Language | The primary language of the Conclusion code.
 Homepage URL | The homepage URL for the Conclusion code.
-Download URL | The download URL for the Conclusion code.
+Download URL | The download URL for the original Conclusion code.
 License URL | The URL for the primary license represented by the License Expression.
 Notice URL | xxx
