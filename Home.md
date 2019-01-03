@@ -8,7 +8,7 @@ exported to a JSON or SQLite file. In addition, Conclusions created in AboutCode
 Manager can be exported to [DejaCode](https://enterprise.dejacode.com/licenses/).
 
 ### Basics
-* [[AboutCode Manager Views]]
+* [[ScanCode Workbench Views]]
 * [[Building]]
 * [[Platform Support]]
  
