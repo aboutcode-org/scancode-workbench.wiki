@@ -1,5 +1,5 @@
 **Basics**
-* [[AboutCode Manager Views]]
+* [[ScanCode Workbench Views]]
 * [[Building]]
 * [[Platform Support]]
  
