@@ -1,9 +1,9 @@
-# AboutCode Manager Platform Support
+# ScanCode Workbench Platform Support
 
 Our approach for platform support is to focus on one primary release for each of Linux, MacOS and Windows. 
 The Priority definitions are:
 1.  Primary - These are the primary platforms for build/test/release on an ongoing basis.  
-2.  Secondary - These are platforms where the primary AboutCode Manager release for the corresponding OS Group should be forward-compatible, e.g., Windows 7 build should work on Windows 10. Issues reported and traced to a Secondary platform may not be fixed.
+2.  Secondary - These are platforms where the primary ScanCode Workbench release for the corresponding OS Group should be forward-compatible, e.g., Windows 7 build should work on Windows 10. Issues reported and traced to a Secondary platform may not be fixed.
 3.  Tertiary - These are any other platforms not listed as Primary or Secondary. In these cases, we will help users help themselves, but we are likely not to fix Issues that only surface on a Tertiary platform.
 
 | OS Group  | Desktop OS  Version | Arch | Priority | Notes |
