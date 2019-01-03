@@ -2,7 +2,7 @@
 
 ![Import a JSON file](https://github.com/nexB/aboutcode-manager/wiki/import-json-file.gif)
 
-* We have provided a set of sample scans that you can quickly review in ScanCode Workbench in order to get a sense of its functionality and the types of information captured by a scan.  The samples are located at [https://github.com/nexB/aboutcode-manager/tree/develop/samples](https://github.com/nexB/aboutcode-manager/tree/develop/samples).
+* We have provided a set of sample scans that you can quickly review in ScanCode Workbench in order to get a sense of its functionality and the types of information captured by a scan.  The samples are located at [https://github.com/nexB/scancode-workbench/tree/develop/samples](https://github.com/nexB/aboutcode-manager/tree/develop/samples).
 
 * To import a ScanCode JSON file:
   * Open the `File` menu and select `Import JSON File` (keyboard shortcut: <kbd>Ctrl+I</kbd> or <kbd>&#8984;+I</kbd>).
