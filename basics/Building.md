@@ -1,8 +1,8 @@
 # Building
  
-* [Linux](https://github.com/nexB/aboutcode-manager/wiki/Building#linux)
-* [macOS](https://github.com/nexB/aboutcode-manager/wiki/Building#macos)
-* [Windows](https://github.com/nexB/aboutcode-manager/wiki/Building#windows)
+* [Linux](https://github.com/nexB/scancode-workbench/wiki/Building#linux)
+* [macOS](https://github.com/nexB/scancode-workbench/wiki/Building#macos)
+* [Windows](https://github.com/nexB/scancode-workbench/wiki/Building#windows)
  
 ## Requirements
  

@@ -1,6 +1,6 @@
 ## Display the view
 
-Once you have a SQLite file loaded into AboutCode Manager, displaying the Chart 
+Once you have a SQLite file loaded into ScanCode Workbench, displaying the Chart 
 Summary View is easy:
 
 1.  Select a file or directory in the Tree View on the left.
@@ -10,7 +10,7 @@ Summary View is easy:
 
 ## Select an attribute
 
-![aboutcode-manager-chart-summary](https://github.com/nexB/aboutcode-manager/wiki/aboutcode-manager-chart-summary.gif)
+![scancode-workbench-chart-summary](https://github.com/nexB/scancode-workbench/wiki/scancode-workbench-chart-summary.gif)
 
 Use the dropdown at the top of the view to select the attribute you want to 
 examine (e.g., `Copyright Statements`, `License Key`).  These attribute values 
@@ -25,7 +25,7 @@ cursor over the text on the left or the bar on the right.
 
 ## Filter Chart Summary
 
-![aboutcode-manager-chart-summary-filtering](https://github.com/nexB/aboutcode-manager/wiki/aboutcode-manager-chart-summary-filter.gif)
+![scancode-workbench-chart-summary-filtering](https://github.com/nexB/scancode-workbench/wiki/scancode-workbench-chart-summary-filter.gif)
 
 You can further filter the summary results by choosing a specific directory or 
 file in the Tree View. The chart will then only show results for that selected 

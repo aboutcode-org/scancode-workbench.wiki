@@ -2,11 +2,11 @@
  
 A Component is a set of software packages or files that share a name, version, owner, license and copyright. A conclusion in ScanCode Workbench refers to documentation of your conclusion about the owner, copyright, and license for some set of software files at a Component level. To create a component, 
  
-![aboutcode-manager-create-component](https://github.com/nexB/aboutcode-manager/wiki/create-component2.gif)
+![scancode-workbench-create-component](https://github.com/nexB/scancode-workbench/wiki/create-component2.gif)
 How to create a component:
 1. In the directory tree on the left, right click on the file. Then, select `Edit Component`. The form will appear when you can fill in the concluded information.
 
-![aboutcode-manager-create-component-from-tree](https://github.com/nexB/aboutcode-manager/wiki/create-component3.gif)
+![scancode-workbench-create-component-from-tree](https://github.com/nexB/scancode-workbench/wiki/create-component3.gif)
 
 ### Component Definitions
 The following fields are available when creating a component:

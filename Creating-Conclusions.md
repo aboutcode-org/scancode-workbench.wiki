@@ -6,11 +6,11 @@ You can record your Conclusions throughout the codebase you're analyzing, at any
  
 To create a Conclusion, begin by navigating to the `ScanDataTable` view.
 
-![ScanDataTable](https://github.com/nexB/aboutcode-manager/blob/replace-wiki-images/assets/app/images/scandatatable-01.png)
+![ScanDataTable](https://github.com/nexB/scancode-workbench/blob/replace-wiki-images/assets/app/images/scandatatable-01.png)
 
 In the directory tree on the left, choose the directory, package or file you want to annotate, right-click that node, and select `Edit Conclusion` in the menu that appears. This will display a form with the path to that node displayed at the top of the form, and a series of attribute names (e.g., `Status`, `Name`, `Version`, `License Expression`, `Owner`, `Copyright`) and associated textboxes, dropdowns or radio buttons to record your input.
 
-![Conclusion-form](https://github.com/nexB/aboutcode-manager/blob/replace-wiki-images/assets/app/images/conclusion-form-01.png)
+![Conclusion-form](https://github.com/nexB/scancode-workbench/blob/replace-wiki-images/assets/app/images/conclusion-form-01.png)
 
 ### Conclusion Definitions
 The following fields are available when creating a Conclusion:
