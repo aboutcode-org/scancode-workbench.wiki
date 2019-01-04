@@ -1,4 +1,4 @@
-![aboutcode-logo](https://github.com/nexB/scancode-workbench/blob/develop/assets/app/images/aboutcode-logo.png)
+![aboutcode-logo](https://github.com/nexB/scancode-workbench/blob/develop/assets/app/images/scancode-workbench-logo.png)
 
 ScanCode Workbench allows you take the scan results from the ScanCode Toolkit and 
 create a software inventory annotated with your summaries or conclusions (we call these Conclusions) at any levels of the codebase you choose. 
