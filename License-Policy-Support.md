@@ -1,5 +1,5 @@
 # License Policy support in ScanCode Workbench
-ScanCode Workbench now has basic support for tracking and viewing license policies that have been applied to a `scancode-toolkit` scan. In order for things to work, your initial `scancode` scan must be run with the `--license-policy` option. You can read more about that here: [License Policy Plugin](https://github.com/nexB/scancode-toolkit/wiki/License-Policy-Plugin)
+ScanCode Workbench now has basic support for tracking and viewing license policies that have been applied to a `scancode-toolkit` scan. In order for things to work, your initial `scancode` scan must be run with the `--license-policy` option. You can read more about that here: [License Policy plugin](https://github.com/nexB/scancode-toolkit/wiki/License-Policy-Plugin)
 
 ## The basics
 While the [License Policy plugin](https://github.com/nexB/scancode-toolkit/wiki/License-Policy-Plugin) can be customized with any number of custom fields and values, ScanCode Workbench only supports a pre-defined set of policy labels. 
