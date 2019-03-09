@@ -28,8 +28,10 @@ license_policies:
     label: Restricted License
 ```
 
-After running a scan with that particular `license-policy.yml` file, viewing the scan in ScanCode Workbench will look like the following: (add image)
+After running a scan with that particular `license-policy.yml` file, viewing the scan in ScanCode Workbench will look like the following: 
+
+![policy-view](https://github.com/nexB/scancode-workbench/wiki/policy-view.png)
 
 As you can see, files which have detected licenses that fall under a particular policy will be shown in the JSTree view with specific icons. This way, you are able to quickly see what files fall under a specific policy.
 
-Additionally, policy details can be found in the scan data view in their own column: License Policy. This column has been added to both the "Origin" column set and "License info" column set. (Add image)
+Additionally, policy details can be found in the scan data view in their own column: License Policy. This column has been added to both the "Origin" column set and "License info" column set.
