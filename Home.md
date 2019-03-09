@@ -13,6 +13,7 @@ Workbench can be exported to [DejaCode](https://enterprise.dejacode.com/licenses
 * [[Platform Support]]
  
 ### Tutorials
+* [[License Policy Support]]
 * [[Import JSON and Export JSON]]
 * [[Open and Save a SQLite File]]
 * [[Creating Conclusions]]
