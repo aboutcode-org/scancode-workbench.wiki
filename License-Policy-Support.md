@@ -11,7 +11,11 @@ While the [License Policy plugin](https://github.com/nexB/scancode-toolkit/wiki/
 | scancode_license_key | Recommended License |
 | scancode_license_key | Restricted License  |
 
-This means in order to take advantage of ScanCode Workbench's policy visualizations, your `license-policy.yml` needs to have `license_key` and `label` filled in. Here is a simple example:
+This means in order to take advantage of ScanCode Workbench's policy features, your `license-policy.yml` needs to have `license_key` and `label` fields at the very least. 
+
+Additionally, in order to take advantage of policy visualizations, `label` values must be one of the 4 above values: Approved License, Prohibited License, Recommended License or Restricted License. Later versions of ScanCode Workbench will eventually evolve to support more dynamic policy values. 
+
+Here is a simple example of a valid `license-policy.yml` file:
 ```
 license_policies:
 -   license_key: apache-2.0
